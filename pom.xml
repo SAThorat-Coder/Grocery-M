@@ -12,12 +12,12 @@
 	<groupId>com.general.stores</groupId>
 	<artifactId>General_Stores</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<packaging>war</packaging>
+	<packaging>jar</packaging>
 	<name>General_Stores</name>
 	<description>General Stores</description>
 
 	<properties>
-		<start-class>com.general.stors.GeneralStoresApplication</start-class>
+		<start-class>com.general.stores.GeneralStoresApplication</start-class>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 		<java.version>1.8</java.version>
@@ -81,6 +81,11 @@
 			<artifactId>itextpdf</artifactId>
 			<version>5.0.6</version>
 		</dependency>
+                <dependency>
+                        <groupId>net.logstash.logback</groupId>
+                        <artifactId>logstash-logback-encoder</artifactId>
+                        <version>6.6</version>
+                </dependency>
 	</dependencies>
 	<build>
 		<plugins>
